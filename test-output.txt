@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/693abd218292/sales-etl
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.14.2
+collecting ... collected 8 items
+
+tests/test_config.py::test_config PASSED                                 [ 12%]
+tests/test_config.py::test_missing_config PASSED                         [ 25%]
+tests/test_config.py::test_same_path PASSED                              [ 37%]
+tests/test_config.py::test_exit_code PASSED                              [ 50%]
+tests/test_config.py::test_json_logging PASSED                           [ 62%]
+tests/test_pipeline.py::test_revenue PASSED                              [ 75%]
+tests/test_pipeline.py::test_bad_input PASSED                            [ 87%]
+tests/test_pipeline.py::test_missing_columns PASSED                      [100%]
+
+=============================== warnings summary ===============================
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 1 warning in 10.21s =========================
